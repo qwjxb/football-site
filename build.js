@@ -1,22 +1,24 @@
 const fs = require('fs');
-const path = require('path');
 
 const template = fs.readFileSync('./templates/page.html', 'utf-8');
-const pages = JSON.parse(fs.readFileSync('./data/pages.json', 'utf-8'));
+const data = JSON.parse(fs.readFileSync('./data/pages.json', 'utf-8'));
 
 if (!fs.existsSync('./dist')) {
   fs.mkdirSync('./dist');
 }
 
-pages.forEach(page => {
-  let output = template
-    .replace(/{{title}}/g, page.title)
-    .replace(/{{content}}/g, page.content)
-    .replace(/{{city}}/g, page.city)
-    .replace(/{{stadium}}/g, page.stadium);
+const clubsHTML = data.clubs.map(club => {
+  return `
+    <div class="card">
+      <h2>${club.name}</h2>
+      <p class="city">Город: ${club.city}</p>
+      <p>${club.desc}</p>
+    </div>
+  `;
+}).join('');
 
-  const filePath = path.join('./dist', `${page.slug}.html`);
-  fs.writeFileSync(filePath, output);
-});
+const output = template.replace('{{clubs}}', clubsHTML);
 
-console.log('⚽ Футбольный сайт сгенерирован!');
+fs.writeFileSync('./dist/index.html', output);
+
+console.log('⚽ Одна страница со всеми клубами создана!');

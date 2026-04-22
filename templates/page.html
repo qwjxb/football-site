@@ -2,19 +2,43 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>{{title}}</title>
+  <title>Футбольные клубы Италии</title>
   <style>
-    body { font-family: Arial; max-width: 800px; margin: 40px auto; }
-    h1 { color: darkblue; }
-    .club { padding: 20px; border: 1px solid #ddd; border-radius: 10px; }
+    body {
+      font-family: Arial;
+      max-width: 900px;
+      margin: 40px auto;
+      background: #f5f5f5;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: darkblue;
+    }
+
+    h2 {
+      margin: 0;
+      color: #222;
+    }
+
+    .city {
+      color: gray;
+    }
   </style>
 </head>
 <body>
-  <div class="club">
-    <h1>{{title}}</h1>
-    <p>{{content}}</p>
-    <p><b>Город:</b> {{city}}</p>
-    <p><b>Стадион:</b> {{stadium}}</p>
-  </div>
+
+<h1>⚽ Футбольные клубы Италии</h1>
+
+{{clubs}}
+
 </body>
 </html>
