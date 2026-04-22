@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "inter",
+    "title": "Inter Milan",
+    "content": "Один из самых титулованных клубов Италии.",
+    "city": "Милан",
+    "stadium": "Сан-Сиро"
+  },
+  {
+    "slug": "juventus",
+    "title": "Juventus",
+    "content": "Самый титулованный клуб Италии.",
+    "city": "Турин",
+    "stadium": "Альянц Стадиум"
+  },
+  {
+    "slug": "milan",
+    "title": "AC Milan",
+    "content": "Легендарный клуб с богатой историей.",
+    "city": "Милан",
+    "stadium": "Сан-Сиро"
+  },
+  {
+    "slug": "napoli",
+    "title": "Napoli",
+    "content": "Клуб, прославленный эпохой Марадоны.",
+    "city": "Неаполь",
+    "stadium": "Диего Армандо Марадона"
+  }
+]
